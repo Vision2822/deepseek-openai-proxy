@@ -1,0 +1,8 @@
+flask>=3.0
+requests>=2.31
+python-dotenv>=1.0
+
+# Optional — enables fast WASM PoW solver.
+# Falls back to pure Python if missing.
+wasmtime>=25.0
+numpy>=1.24
